@@ -27,6 +27,6 @@ ax2.set_xlabel("Start Hour")
 ax2.set_ylabel("Energy (kWh)")
 ax2.grid(axis="y")
 
-# Display both charts
+
 plt.tight_layout()
 plt.show()
